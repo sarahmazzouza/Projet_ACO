@@ -1,0 +1,55 @@
+problem,target,reference,n_pairs,median_diff_gap,target_better,ties,reference_better,p_raw,effect,p_holm,verdict
+berlin52,shapley,single,30,1.7501988862370728,25,0,5,0.00047103332638897275,0.7311827956989247,0.023551666319448637,cible meilleure
+berlin52,shapley,no_exchange,30,-0.00662954123574645,14,1,15,0.8967367468909864,0.027586206896551724,1.0,pas de différence significative
+berlin52,shapley,uniform,30,0.0,11,5,14,0.829294258505312,-0.04923076923076923,1.0,pas de différence significative
+berlin52,shapley,random,30,-0.0331477061787324,12,3,15,0.4558220151416308,-0.164021164021164,1.0,pas de différence significative
+berlin52,shapley,quality,30,0.0,14,3,13,0.9329627346518554,0.018518518518518517,1.0,pas de différence significative
+berlin52,shapley,shapley_free,30,0.0,0,19,11,0.0009765625,-1.0,0.0478515625,cible moins bonne
+eil51,shapley,single,30,3.2863849765258215,28,1,1,3.152627391509961e-06,0.9908045977011494,0.000160783996967008,cible meilleure
+eil51,shapley,no_exchange,30,0.0,14,3,13,0.9040840736177794,-0.026455026455026454,1.0,pas de différence significative
+eil51,shapley,uniform,30,0.11737089201877904,15,1,14,0.6341221066921707,-0.10114942528735632,1.0,pas de différence significative
+eil51,shapley,random,30,-0.352112676056338,13,1,16,0.7868641959430555,-0.05747126436781609,1.0,pas de différence significative
+eil51,shapley,quality,30,0.0,14,4,12,0.7994320319843204,0.05698005698005698,1.0,pas de différence significative
+eil51,shapley,shapley_free,30,0.0,0,19,11,0.0009765625,-1.0,0.0478515625,cible moins bonne
+knap_correlated_n100_seed7,shapley,single,30,0.0,5,25,0,0.0625,1.0,1.0,pas de différence significative
+knap_correlated_n100_seed7,shapley,no_exchange,30,0.0,0,30,0,1.0,0.0,1.0,pas de différence significative
+knap_correlated_n100_seed7,shapley,uniform,30,0.0,0,30,0,1.0,0.0,1.0,pas de différence significative
+knap_correlated_n100_seed7,shapley,random,30,0.0,0,30,0,1.0,0.0,1.0,pas de différence significative
+knap_correlated_n100_seed7,shapley,quality,30,0.0,0,30,0,1.0,0.0,1.0,pas de différence significative
+knap_correlated_n100_seed7,shapley,shapley_free,30,0.0,0,30,0,1.0,0.0,1.0,pas de différence significative
+knap_correlated_n200_seed7,shapley,single,30,0.3322259136212625,27,3,0,2.0998860193316416e-06,1.0,0.00010919407300524536,cible meilleure
+knap_correlated_n200_seed7,shapley,no_exchange,30,0.0,6,23,1,0.125,0.6785714285714286,1.0,pas de différence significative
+knap_correlated_n200_seed7,shapley,uniform,30,0.0,4,22,4,1.0,0.1111111111111111,1.0,pas de différence significative
+knap_correlated_n200_seed7,shapley,random,30,0.0,5,19,6,1.0,-0.015151515151515152,1.0,pas de différence significative
+knap_correlated_n200_seed7,shapley,quality,30,0.0,6,18,6,1.0,-0.07692307692307693,1.0,pas de différence significative
+knap_correlated_n200_seed7,shapley,shapley_free,30,0.0,0,29,1,1.0,-1.0,1.0,pas de différence significative
+knap_correlated_n50_seed7,shapley,single,30,0.0,0,30,0,1.0,0.0,1.0,pas de différence significative
+knap_correlated_n50_seed7,shapley,no_exchange,30,0.0,0,30,0,1.0,0.0,1.0,pas de différence significative
+knap_correlated_n50_seed7,shapley,uniform,30,0.0,0,30,0,1.0,0.0,1.0,pas de différence significative
+knap_correlated_n50_seed7,shapley,random,30,0.0,0,30,0,1.0,0.0,1.0,pas de différence significative
+knap_correlated_n50_seed7,shapley,quality,30,0.0,0,30,0,1.0,0.0,1.0,pas de différence significative
+knap_correlated_n50_seed7,shapley,shapley_free,30,0.0,0,30,0,1.0,0.0,1.0,pas de différence significative
+knap_uncorrelated_n100_seed7,shapley,single,30,0.0,9,16,5,0.10118743267851761,0.47619047619047616,1.0,pas de différence significative
+knap_uncorrelated_n100_seed7,shapley,no_exchange,30,0.0,8,14,8,0.6532612747514075,0.11764705882352941,1.0,pas de différence significative
+knap_uncorrelated_n100_seed7,shapley,uniform,30,0.0,4,17,9,0.266845703125,-0.38461538461538464,1.0,pas de différence significative
+knap_uncorrelated_n100_seed7,shapley,random,30,0.0,5,17,8,0.806640625,-0.14285714285714285,1.0,pas de différence significative
+knap_uncorrelated_n100_seed7,shapley,quality,30,0.0,5,13,12,0.17971249487899976,-0.3333333333333333,1.0,pas de différence significative
+knap_uncorrelated_n100_seed7,shapley,shapley_free,30,0.0,0,29,1,1.0,-1.0,1.0,pas de différence significative
+knap_uncorrelated_n200_seed7,shapley,single,30,0.1705029838022165,30,0,0,1.6773596492011899e-06,1.0,8.890006140766306e-05,cible meilleure
+knap_uncorrelated_n200_seed7,shapley,no_exchange,30,0.0,10,13,7,0.11475468175792747,0.42483660130718953,1.0,pas de différence significative
+knap_uncorrelated_n200_seed7,shapley,uniform,30,0.0,5,15,10,0.15729920705028516,-0.375,1.0,pas de différence significative
+knap_uncorrelated_n200_seed7,shapley,random,30,0.0,12,12,6,0.035859621264860315,0.543859649122807,1.0,pas de différence significative
+knap_uncorrelated_n200_seed7,shapley,quality,30,0.0,7,14,9,0.4890643753019711,0.19117647058823528,1.0,pas de différence significative
+knap_uncorrelated_n200_seed7,shapley,shapley_free,30,0.0,0,28,2,0.5,-1.0,1.0,pas de différence significative
+knap_uncorrelated_n50_seed7,shapley,single,30,0.0,0,30,0,1.0,0.0,1.0,pas de différence significative
+knap_uncorrelated_n50_seed7,shapley,no_exchange,30,0.0,0,30,0,1.0,0.0,1.0,pas de différence significative
+knap_uncorrelated_n50_seed7,shapley,uniform,30,0.0,0,30,0,1.0,0.0,1.0,pas de différence significative
+knap_uncorrelated_n50_seed7,shapley,random,30,0.0,0,30,0,1.0,0.0,1.0,pas de différence significative
+knap_uncorrelated_n50_seed7,shapley,quality,30,0.0,0,30,0,1.0,0.0,1.0,pas de différence significative
+knap_uncorrelated_n50_seed7,shapley,shapley_free,30,0.0,0,30,0,1.0,0.0,1.0,pas de différence significative
+st70,shapley,single,30,9.925925925925924,30,0,0,1.862645149230957e-09,1.0,1.0058283805847168e-07,cible meilleure
+st70,shapley,no_exchange,30,-0.8148148148148147,11,1,18,0.1095415410126969,-0.34022988505747126,1.0,pas de différence significative
+st70,shapley,uniform,30,-0.14814814814814792,14,0,16,0.6582882141987811,-0.09247311827956989,1.0,pas de différence significative
+st70,shapley,random,30,-1.4814814814814814,12,0,18,0.04600581398683977,-0.4172043010752688,1.0,pas de différence significative
+st70,shapley,quality,30,-0.5185185185185186,14,0,16,0.440376510307401,-0.16129032258064516,1.0,pas de différence significative
+st70,shapley,shapley_free,30,0.0,0,22,8,0.0078125,-1.0,0.3671875,pas de différence significative

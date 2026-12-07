@@ -1,0 +1,129 @@
+                    instance       variant  n  gap_moy  gap_med  ecart_type  succes_2pct  optimum  eval_gap2
+  knap_correlated_n100_seed7   no_exchange 30    0.022    0.000       1.826           30       29    445.333
+  knap_correlated_n100_seed7       uniform 30    0.000    0.000       0.000           30       30    442.667
+  knap_correlated_n100_seed7       quality 30    0.000    0.000       0.000           30       30    432.000
+  knap_correlated_n100_seed7       shapley 30    0.000    0.000       0.000           30       30    500.000
+  knap_correlated_n100_seed7     fshap_mix 30    0.000    0.000       0.000           30       30    432.000
+  knap_correlated_n100_seed7   fshap_alloc 30    0.000    0.000       0.000           30       30    428.000
+  knap_correlated_n100_seed7 quality_alloc 30    0.000    0.000       0.000           30       30    425.333
+  knap_correlated_n200_seed7   no_exchange 30    0.321    0.332       1.826           30        1    508.000
+  knap_correlated_n200_seed7       uniform 30    0.233    0.332       4.661           30        9    553.333
+  knap_correlated_n200_seed7       quality 30    0.266    0.332       4.068           30        6    533.333
+  knap_correlated_n200_seed7       shapley 30    0.255    0.332       4.302           30        7    608.500
+  knap_correlated_n200_seed7     fshap_mix 30    0.233    0.332       4.661           30        9    533.333
+  knap_correlated_n200_seed7   fshap_alloc 30    0.245    0.332       4.445           30        7    524.000
+  knap_correlated_n200_seed7 quality_alloc 30    0.221    0.332       4.795           30       10    501.333
+   knap_correlated_n50_seed7   no_exchange 30    0.000    0.000       0.000           30       30    240.000
+   knap_correlated_n50_seed7       uniform 30    0.000    0.000       0.000           30       30    240.000
+   knap_correlated_n50_seed7       quality 30    0.000    0.000       0.000           30       30    240.000
+   knap_correlated_n50_seed7       shapley 30    0.000    0.000       0.000           30       30    240.000
+   knap_correlated_n50_seed7     fshap_mix 30    0.000    0.000       0.000           30       30    240.000
+   knap_correlated_n50_seed7   fshap_alloc 30    0.000    0.000       0.000           30       30    240.000
+   knap_correlated_n50_seed7 quality_alloc 30    0.000    0.000       0.000           30       30    240.000
+knap_uncorrelated_n100_seed7   no_exchange 30    0.030    0.046       0.711           30       13     76.000
+knap_uncorrelated_n100_seed7       uniform 30    0.030    0.046       0.606           30       12     76.000
+knap_uncorrelated_n100_seed7       quality 30    0.027    0.046       0.498           30       12     76.000
+knap_uncorrelated_n100_seed7       shapley 30    0.032    0.046       0.596           30       11     76.000
+knap_uncorrelated_n100_seed7     fshap_mix 30    0.034    0.046       0.521           30        9     76.000
+knap_uncorrelated_n100_seed7   fshap_alloc 30    0.037    0.046       0.610           30        9     76.000
+knap_uncorrelated_n100_seed7 quality_alloc 30    0.029    0.046       0.490           30       11     76.000
+knap_uncorrelated_n200_seed7   no_exchange 30    0.015    0.000       1.119           30       18    161.333
+knap_uncorrelated_n200_seed7       uniform 30    0.011    0.000       0.819           30       18    161.333
+knap_uncorrelated_n200_seed7       quality 30    0.011    0.000       1.042           30       22    161.333
+knap_uncorrelated_n200_seed7       shapley 30    0.007    0.000       0.922           30       25    161.333
+knap_uncorrelated_n200_seed7     fshap_mix 30    0.006    0.000       0.651           30       23    161.333
+knap_uncorrelated_n200_seed7   fshap_alloc 30    0.008    0.000       0.928           30       25    161.333
+knap_uncorrelated_n200_seed7 quality_alloc 30    0.006    0.000       0.785           30       26    161.333
+ knap_uncorrelated_n50_seed7   no_exchange 30    0.000    0.000       0.000           30       30     45.333
+ knap_uncorrelated_n50_seed7       uniform 30    0.000    0.000       0.000           30       30     45.333
+ knap_uncorrelated_n50_seed7       quality 30    0.000    0.000       0.000           30       30     45.333
+ knap_uncorrelated_n50_seed7       shapley 30    0.000    0.000       0.000           30       30     45.333
+ knap_uncorrelated_n50_seed7     fshap_mix 30    0.000    0.000       0.000           30       30     45.333
+ knap_uncorrelated_n50_seed7   fshap_alloc 30    0.000    0.000       0.000           30       30     45.333
+ knap_uncorrelated_n50_seed7 quality_alloc 30    0.000    0.000       0.000           30       30     45.333
+
+                    instance             a             b  n  diff_med  p_brut  p_holm
+  knap_correlated_n100_seed7     fshap_mix   no_exchange 30       0.0  0.3173  1.0000
+  knap_correlated_n100_seed7   fshap_alloc   no_exchange 30       0.0  0.3173  1.0000
+  knap_correlated_n100_seed7 quality_alloc   no_exchange 30       0.0  0.3173  1.0000
+  knap_correlated_n100_seed7     fshap_mix       quality 30       0.0  1.0000  1.0000
+  knap_correlated_n100_seed7     fshap_mix       shapley 30       0.0  1.0000  1.0000
+  knap_correlated_n100_seed7     fshap_mix quality_alloc 30       0.0  1.0000  1.0000
+  knap_correlated_n100_seed7   fshap_alloc       uniform 30       0.0  1.0000  1.0000
+  knap_correlated_n100_seed7     fshap_mix       uniform 30       0.0  1.0000  1.0000
+  knap_correlated_n100_seed7   fshap_alloc       quality 30       0.0  1.0000  1.0000
+  knap_correlated_n100_seed7   fshap_alloc       shapley 30       0.0  1.0000  1.0000
+  knap_correlated_n100_seed7   fshap_alloc quality_alloc 30       0.0  1.0000  1.0000
+  knap_correlated_n100_seed7 quality_alloc       uniform 30       0.0  1.0000  1.0000
+  knap_correlated_n100_seed7 quality_alloc       quality 30       0.0  1.0000  1.0000
+  knap_correlated_n100_seed7 quality_alloc       shapley 30       0.0  1.0000  1.0000
+  knap_correlated_n200_seed7 quality_alloc   no_exchange 30       0.0  0.0067  0.0932
+  knap_correlated_n200_seed7     fshap_mix   no_exchange 30       0.0  0.0114  0.1484
+  knap_correlated_n200_seed7   fshap_alloc   no_exchange 30       0.0  0.0114  0.1484
+  knap_correlated_n200_seed7 quality_alloc       quality 30       0.0  0.2482  1.0000
+  knap_correlated_n200_seed7   fshap_alloc quality_alloc 30       0.0  0.3457  1.0000
+  knap_correlated_n200_seed7     fshap_mix       quality 30       0.0  0.3657  1.0000
+  knap_correlated_n200_seed7 quality_alloc       shapley 30       0.0  0.4386  1.0000
+  knap_correlated_n200_seed7     fshap_mix       shapley 30       0.0  0.5637  1.0000
+  knap_correlated_n200_seed7   fshap_alloc       quality 30       0.0  0.6978  1.0000
+  knap_correlated_n200_seed7   fshap_alloc       uniform 30       0.0  0.7552  1.0000
+  knap_correlated_n200_seed7 quality_alloc       uniform 30       0.0  0.7630  1.0000
+  knap_correlated_n200_seed7     fshap_mix quality_alloc 30       0.0  0.7815  1.0000
+  knap_correlated_n200_seed7   fshap_alloc       shapley 30       0.0  0.8084  1.0000
+  knap_correlated_n200_seed7     fshap_mix       uniform 30       0.0  1.0000  1.0000
+   knap_correlated_n50_seed7     fshap_mix   no_exchange 30       0.0  1.0000  1.0000
+   knap_correlated_n50_seed7     fshap_mix       uniform 30       0.0  1.0000  1.0000
+   knap_correlated_n50_seed7     fshap_mix       quality 30       0.0  1.0000  1.0000
+   knap_correlated_n50_seed7     fshap_mix       shapley 30       0.0  1.0000  1.0000
+   knap_correlated_n50_seed7     fshap_mix quality_alloc 30       0.0  1.0000  1.0000
+   knap_correlated_n50_seed7   fshap_alloc   no_exchange 30       0.0  1.0000  1.0000
+   knap_correlated_n50_seed7   fshap_alloc       uniform 30       0.0  1.0000  1.0000
+   knap_correlated_n50_seed7   fshap_alloc       quality 30       0.0  1.0000  1.0000
+   knap_correlated_n50_seed7   fshap_alloc       shapley 30       0.0  1.0000  1.0000
+   knap_correlated_n50_seed7   fshap_alloc quality_alloc 30       0.0  1.0000  1.0000
+   knap_correlated_n50_seed7 quality_alloc   no_exchange 30       0.0  1.0000  1.0000
+   knap_correlated_n50_seed7 quality_alloc       uniform 30       0.0  1.0000  1.0000
+   knap_correlated_n50_seed7 quality_alloc       quality 30       0.0  1.0000  1.0000
+   knap_correlated_n50_seed7 quality_alloc       shapley 30       0.0  1.0000  1.0000
+knap_uncorrelated_n100_seed7   fshap_alloc       quality 30       0.0  0.1346  1.0000
+knap_uncorrelated_n100_seed7   fshap_alloc quality_alloc 30       0.0  0.1635  1.0000
+knap_uncorrelated_n100_seed7     fshap_mix       quality 30       0.0  0.2253  1.0000
+knap_uncorrelated_n100_seed7   fshap_alloc   no_exchange 30       0.0  0.2504  1.0000
+knap_uncorrelated_n100_seed7   fshap_alloc       shapley 30       0.0  0.3458  1.0000
+knap_uncorrelated_n100_seed7     fshap_mix quality_alloc 30       0.0  0.3938  1.0000
+knap_uncorrelated_n100_seed7   fshap_alloc       uniform 30       0.0  0.4584  1.0000
+knap_uncorrelated_n100_seed7 quality_alloc       shapley 30       0.0  0.5193  1.0000
+knap_uncorrelated_n100_seed7 quality_alloc   no_exchange 30       0.0  0.6533  1.0000
+knap_uncorrelated_n100_seed7 quality_alloc       quality 30       0.0  0.7389  1.0000
+knap_uncorrelated_n100_seed7     fshap_mix   no_exchange 30       0.0  0.7401  1.0000
+knap_uncorrelated_n100_seed7 quality_alloc       uniform 30       0.0  0.7926  1.0000
+knap_uncorrelated_n100_seed7     fshap_mix       uniform 30       0.0  0.8679  1.0000
+knap_uncorrelated_n100_seed7     fshap_mix       shapley 30       0.0  1.0000  1.0000
+knap_uncorrelated_n200_seed7 quality_alloc   no_exchange 30       0.0  0.0546  0.7644
+knap_uncorrelated_n200_seed7     fshap_mix   no_exchange 30       0.0  0.1158  1.0000
+knap_uncorrelated_n200_seed7 quality_alloc       uniform 30       0.0  0.1567  1.0000
+knap_uncorrelated_n200_seed7   fshap_alloc   no_exchange 30       0.0  0.2251  1.0000
+knap_uncorrelated_n200_seed7   fshap_alloc       uniform 30       0.0  0.2377  1.0000
+knap_uncorrelated_n200_seed7     fshap_mix       uniform 30       0.0  0.2435  1.0000
+knap_uncorrelated_n200_seed7 quality_alloc       quality 30       0.0  0.2763  1.0000
+knap_uncorrelated_n200_seed7     fshap_mix       quality 30       0.0  0.3304  1.0000
+knap_uncorrelated_n200_seed7   fshap_alloc       quality 30       0.0  0.3956  1.0000
+knap_uncorrelated_n200_seed7   fshap_alloc quality_alloc 30       0.0  0.6701  1.0000
+knap_uncorrelated_n200_seed7     fshap_mix quality_alloc 30       0.0  0.7127  1.0000
+knap_uncorrelated_n200_seed7 quality_alloc       shapley 30       0.0  0.7622  1.0000
+knap_uncorrelated_n200_seed7   fshap_alloc       shapley 30       0.0  0.9172  1.0000
+knap_uncorrelated_n200_seed7     fshap_mix       shapley 30       0.0  0.9630  1.0000
+ knap_uncorrelated_n50_seed7     fshap_mix   no_exchange 30       0.0  1.0000  1.0000
+ knap_uncorrelated_n50_seed7     fshap_mix       uniform 30       0.0  1.0000  1.0000
+ knap_uncorrelated_n50_seed7     fshap_mix       quality 30       0.0  1.0000  1.0000
+ knap_uncorrelated_n50_seed7     fshap_mix       shapley 30       0.0  1.0000  1.0000
+ knap_uncorrelated_n50_seed7     fshap_mix quality_alloc 30       0.0  1.0000  1.0000
+ knap_uncorrelated_n50_seed7   fshap_alloc   no_exchange 30       0.0  1.0000  1.0000
+ knap_uncorrelated_n50_seed7   fshap_alloc       uniform 30       0.0  1.0000  1.0000
+ knap_uncorrelated_n50_seed7   fshap_alloc       quality 30       0.0  1.0000  1.0000
+ knap_uncorrelated_n50_seed7   fshap_alloc       shapley 30       0.0  1.0000  1.0000
+ knap_uncorrelated_n50_seed7   fshap_alloc quality_alloc 30       0.0  1.0000  1.0000
+ knap_uncorrelated_n50_seed7 quality_alloc   no_exchange 30       0.0  1.0000  1.0000
+ knap_uncorrelated_n50_seed7 quality_alloc       uniform 30       0.0  1.0000  1.0000
+ knap_uncorrelated_n50_seed7 quality_alloc       quality 30       0.0  1.0000  1.0000
+ knap_uncorrelated_n50_seed7 quality_alloc       shapley 30       0.0  1.0000  1.0000
